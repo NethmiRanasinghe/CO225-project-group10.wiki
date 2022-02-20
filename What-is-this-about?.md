@@ -1,4 +1,4 @@
-Welcome to **Chit-Chat**!
+It's **Chit-Chat**!
 # The Bluetooth-based Android Chatting Application
 
 ![](https://lh3.googleusercontent.com/tgAXBaE99XMu8Xmz56XkkN42KcTF13bW52CJOjrx739aVm6dU3-_tWlhkOG3sTGM-DA=w220)
