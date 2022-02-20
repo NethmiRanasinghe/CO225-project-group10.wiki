@@ -2,6 +2,6 @@
 
 This is a project done by a team of second-year Computer Engineering undergraduates of University of Peradeniya to design and develop an Android Mobile Application.
 
-![](https://download.logo.wine/logo/Android_(operating_system)/Android_(operating_system)-Logo.wine.png)
+![](https://iconape.com/wp-content/files/pm/32121/svg/android-logo-2019.svg)
 
 Follow our wiki to find out more extensive details about our project.
