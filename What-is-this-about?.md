@@ -1,11 +1,11 @@
-Welcome to <app name>
+Welcome to **Chit-Chat**!
 # The Bluetooth-based Android Chatting Application
 
-![](https://www.google.com/search?q=bluetooth+chatting&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj_j8aS8o72AhU1TWwGHaZTBl8Q_AUoAXoECAEQAw&biw=1280&bih=569&dpr=1.5#imgrc=7KVAAIjjXr57-M&imgdii=ZOSqel8PkYkBGM)
+![](https://lh3.googleusercontent.com/tgAXBaE99XMu8Xmz56XkkN42KcTF13bW52CJOjrx739aVm6dU3-_tWlhkOG3sTGM-DA=w220)
 
-The main aim of this mobile application is to enable two-way chat over Bluetooth.
+This mobile application is built with the aim of enabling two-way chat over Bluetooth.
 
-The main and the most significant features of this application are,
+The main and the most significant **features** of this application are,
 
 * Help the Android users to chat via Bluetooth.
 * Can have a list of paired devices.
