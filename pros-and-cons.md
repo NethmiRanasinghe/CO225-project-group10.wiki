@@ -1,5 +1,5 @@
 Ever since the mobile phone made its way to the pockets of millions of users around the world it became the fastest and most efficient way to communicate. 
-At present chatting is a very popular mode of communication which is done via SMS, and also via internet chatting platforms such as WhatsApp, Messenger, Viber, etc.
+At present chatting is a very popular mode of communication which is done via SMS, and also via online chatting platforms such as WhatsApp, Messenger, Viber, etc.
 
 
 But what if you wanted to convey an important message to a friend who is standing next to you in a noisy surrounding that discourages you from verbal communication. Are you going to send an SMS costing a few cents or WhatsApp sacrificing a few data charges or would you rather send a free message without spending a single cent via Bluetooth? That's when Chit-Chat comes into use.
