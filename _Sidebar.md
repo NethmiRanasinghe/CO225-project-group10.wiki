@@ -1,3 +1,3 @@
-* Home
-* What is this about?
-* pros and cons
+* [Home](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki)
+* [What is this about?](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki)
+* [pros and cons](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki)
