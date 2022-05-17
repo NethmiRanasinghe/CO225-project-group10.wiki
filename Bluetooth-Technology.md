@@ -1,0 +1,1 @@
+Bluetooth is a wide spread wireless technology
