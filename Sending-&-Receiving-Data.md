@@ -1,0 +1,1 @@
+After you have successfully connected to a Bluetooth device, each one has a connected BluetoothSocket. You can now share information between devices. Using the BluetoothSocket, the general procedure to transfer data is as follows
