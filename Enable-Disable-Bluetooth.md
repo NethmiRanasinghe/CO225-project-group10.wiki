@@ -1,0 +1,1 @@
+The first step is adding the Bluetooth permissions to your manifest file in order to use the following APIs.
