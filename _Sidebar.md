@@ -5,3 +5,4 @@
 * [Bluetooth Technology](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Bluetooth-Technology)
 * [Enable/Disable Bluetooth](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Enable-disable-Bluetooth)
 * [Discover devices](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Discover-devices)
+* [Connecting Devices](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Connecting-Devices)
