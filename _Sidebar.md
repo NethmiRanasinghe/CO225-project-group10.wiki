@@ -3,3 +3,4 @@
 * [pros and cons](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/pros-and-cons)
 * [Plan to achieve the goal](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Plan-to-achieve-the-goal)
 * [Bluetooth Technology](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Bluetooth-Technology)
+ * [Enable/Disable Bluetooth](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Enable-disable-Bluetooth)
