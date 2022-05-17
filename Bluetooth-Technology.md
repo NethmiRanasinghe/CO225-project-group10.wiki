@@ -6,9 +6,9 @@ exchange messages.
 
 ***Android studio*** has provided access to these Bluetooth functionalities through Bluetooth APIs. Let's see how to use the Bluetooth APIs to accomplish the four major tasks necessary to communicate using Bluetooth.
 
-1. Enable/disable Bluetooth
-1. Discover devices                                                    
-1. Connecting devices
-1. Sending/receiving data
+1. [Enable/disable Bluetooth](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Enable-disable-Bluetooth)
+1. [Discover devices](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Discover-devices)                                                    
+1. [Connecting devices](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Connecting-Devices)
+1. [Sending/receiving data](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Sending-&-Receiving-Data)
 
 
