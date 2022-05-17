@@ -1,1 +1,1 @@
-Bluetooth is a wide spread wireless technology
+        Bluetooth is a widespread wireless technology that allows a device to wirelessly exchange data with other Bluetooth devices.
