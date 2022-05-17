@@ -4,6 +4,9 @@ First, they must form a channel of communication between devices using a pairing
 accepts the pairing request, the two devices complete a bonding process. After the pairing and bonding processes are complete, the two devices can 
 exchange messages.
 
+<p align = "center">
+<img src="https://blog.solidsignal.com/wp-content/uploads/2018/02/Bluetooth.jpg" width = "500" height = "200">  
+
 ***Android studio*** has provided access to these Bluetooth functionalities through Bluetooth APIs. Let's see how to use the Bluetooth APIs to accomplish the four major tasks necessary to communicate using Bluetooth.
 
 1. [Enable/disable Bluetooth](https://github.com/NethmiRanasinghe/CO225-project-group10/wiki/Enable-disable-Bluetooth)
