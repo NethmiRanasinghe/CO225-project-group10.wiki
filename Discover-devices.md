@@ -9,7 +9,7 @@ To start the discovery it is possible to use `startDiscovery()` method of `Bluet
 ```
 if (!mBluetoothAdapter.isDiscovering()) {
 
-            //check BT permissions in manifest
+            //checking the bluetooth permissions given in the manifest file
             checkBTPermissions();
 
             mBluetoothAdapter.startDiscovery();
