@@ -40,12 +40,15 @@ private BroadcastReceiver mBroadcastReceiver3 = new BroadcastReceiver() {
 
 
 
-To cancel the discovery
+To cancel the discovery we can use `cancelDiscovery()` method.
 
+
+***
 
 
 **`bluetoothDevice`**
 
+Represents a remote Bluetooth device. Use this to request a connection with a remote device through a `BluetoothSocket` or query information about the device such as its name, address, class, and bonding state
 
 
 ***
