@@ -43,6 +43,8 @@ Here, we implement `AdapterView.OnItemClickListener`interface. This is an interf
 
 Android `BluetoothDevice` `createBond()` Start the bonding (pairing) process with the remote device.
 
+![](https://www.seekpng.com/png/detail/265-2656682_phone-connection-vector-connect-mobile-icon-png.png)
+
  
 
 
