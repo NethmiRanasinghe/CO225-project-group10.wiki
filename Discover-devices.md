@@ -36,9 +36,11 @@ private BroadcastReceiver mBroadcastReceiver3 = new BroadcastReceiver() {
         }
 };
 ```
+After completing discovery, system will broadcast `BluetoothDevice.ACTION_FOUND` `Intent`.This `Intent` contains extra fields `EXTRA_DEVICES` and `EXTRA_CLASS`, representing a `BluetoothDevice` and a `BluetoothClass` respectively.
 
+Here, we are using `ArrayList` to hold devices we are searching for.
 
-
+If we are using any android version greater than `LOLLIPOP`, it is necessary to require a special permission check to start discovery.
 
 To cancel the discovery we can use `cancelDiscovery()` method.
 
